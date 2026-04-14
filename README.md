@@ -85,7 +85,7 @@ This repository contains the comprehensive digital documentation, research findi
 
 We welcome contributions from all students! Whether it's fixing a bug, adding a feature, or improving documentation, your help is appreciated.
 
-Please read our [Contribution Guidelines](https://ais-dev-5fbx2il5bo63zd3xnfez2r-158724788088.asia-southeast1.run.app/contributing) for details on our code of conduct and the process for submitting pull requests.
+Please read our [Contribution Guidelines](https://poornima-nexus-rtu-final-year-project.vercel.app/contributing) for details on our code of conduct and the process for submitting pull requests.
 
 ## 📜 License
 

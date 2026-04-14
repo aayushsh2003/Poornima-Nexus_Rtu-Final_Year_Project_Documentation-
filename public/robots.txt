@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://poornima-nexus-rtu-final-year-project.vercel.app/sitemap.xml
